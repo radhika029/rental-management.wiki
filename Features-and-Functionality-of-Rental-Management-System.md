@@ -22,5 +22,57 @@
 3.**Consumer:** It is the user that will purchase the product and it can also view and update their details.
 
 
+## Users and Characteristics:
+
+ 
+**Admin:**
+
+ 
+1. Admin can login to the system.
+
+ 
+2. Verify the car information database.
+
+ 
+3. Generate price strategy.
+
+ 
+4. Handle the payment system.
+
+ 
+5. Finalize the order.
+
+ 
+6. Cancel the order.
+
+ 
+**Employee/vendor:**
+
+ 
+1. It updates the database.
+ 
+2. Give information to the customer about the car.
+
+ 
+3. Provides the alternatives.
+
+ 
+4. Maintain contacts.
+ 
+**Customer:**
+
+ 
+1. Customer can login to the system.
+
+ 
+2. Visit the website.
+
+ 
+3. Place the order.
+
+ 
+4. Cancel the order.
+
+
  
 
